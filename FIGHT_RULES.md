@@ -16,7 +16,12 @@ Read before writing. Run the checklist at the bottom before spending credits.
 8. **The VFX does not go out after an attack.** — 공격 후 불꽃 꺼짐 금지.
 9. **One creature per clip** (8 s). Two or more in a 15 s clip broke faces twice. — 괴물 하나당 한 클립.
 10. **Nobody bounces off a shield by himself.** The lead sends him flying. — 방어막에 스스로 튕겨나가는 그림 금지.
-11. **A projectile arm is not a gun.** It thrusts and sweeps like a spear. — 쏘는 구도 금지. 창처럼 찌르고 휘두른다.
+11. **No moves a character has never shown on screen.** If they never fired a projectile before, they don't start now. — 화면에서 보여준 적 없는 기술 금지.
+12. **The lead's own body travels in every beat.** Effects, snakes or weapons moving while the lead stands and extends an arm = fail. — 주인공 몸이 직접 이동해야 통과. 이펙트만 움직이면 실패.
+13. **No end pose.** No standing pose, no kneeling to finish. The cut ends mid-motion. — 끝 포즈 금지. 동작 도중에 끝낸다.
+14. **A big technique shows its result.** It pierces, throws, or leaves its color on the body — never just wraps around and fades. Firing pushes the lead back; he never sits. — 큰 기술은 결과가 보여야. 쏠 때 앉지 말고 밀려난다.
+15. **No decorative arcs in the air.** The trajectory passes through the body → a mark appears there → the body reacts, in one sentence. — 허공에 큰 호 금지. 궤적이 몸을 통과 → 자국 → 반응.
+16. **The opponent fights back while being hit.** An opponent who only absorbs blows reads fake, however flashy. — 상대도 맞으면서 반격한다. 맞기만 하면 가짜 같다.
 
 ## Beat method
 
@@ -41,6 +46,10 @@ Also:
 - If the fight has to last (nobody dies, three opponents), alternate two powers and change the angle per exchange instead of adding more hits. — 길게 가야 하면 타격 수가 아니라 능력 교대·앵글 교대.
 - The lead stays **slim, never bulky**, whatever the angle. Build drifts wide in full shots unless you say so. — 주인공은 항상 날씬하게.
 - Fixed left/right placements stay fixed across angle changes (e.g. the spear-arm creature is always to the lead's left). — 좌우 배치는 앵글이 바뀌어도 유지.
+- **A new cut opens on a clearly different angle** from the previous cut's end (back view → 90° side). — 새 컷은 앞 컷 끝과 다른 앵글로 시작.
+- **Change the lens, not just the angle.** Same lens cut after cut gets boring fast. — 컷마다 같은 렌즈 반복 금지.
+- **White flashes are rare.** Each one tends to become a cut and erase the moment of contact (8 of 9 did). Use about three per long cut, on moments whose cause is obvious; show hits whose cause matters waist-up with no flash. — 번쩍임은 큰 순간 3번쯤만. 원인을 보여야 하는 타격은 번쩍임 없이.
+- **Fast, but readable.** Viewers who saw a very fast fight said they couldn't follow it. A touch slower than "too fast". — 너무 빠르면 못 따라온다. 조금만 느리게.
 
 ## The bar
 
@@ -53,7 +62,10 @@ The script is the forest. The video is allowed to be more spectacular than the s
 ## Pre-run checklist
 
 - [ ] No "hits / strikes" sentence anywhere
-- [ ] Lead moves from → to in every beat
+- [ ] Lead's own body moves from → to in every beat (not just the effect)
+- [ ] Opponent counters in its own sentence
+- [ ] Opening angle differs from the previous cut's end; lens differs too
+- [ ] No previous-cut frame and no other cut's scene still in the references
 - [ ] One thing breaks per beat
 - [ ] Camera position stated first, then a move per beat
 - [ ] Flash + hit-stop + physical result on every contact
@@ -62,4 +74,6 @@ The script is the forest. The video is allowed to be more spectacular than the s
 - [ ] One creature, one face, headcount with total and positions
 - [ ] End frame described and different from the first composition
 - [ ] FAIL list written for this cut's specific risks
-- [ ] Prompt under 10,000 characters
+- [ ] Ends mid-motion, no pose
+- [ ] Prompt near 5,000 characters (hard limit 10,000)
+- [ ] Tool duration setting = prompt duration

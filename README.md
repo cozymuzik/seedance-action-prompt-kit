@@ -24,6 +24,7 @@ Solo AI filmmakers and short-form creators fighting the same things:
 | [TEMPLATE.md](TEMPLATE.md) | The 7 blocks every cut gets, the tag-block format, and the action-prose skeleton |
 | [FAILURE_RULES.md](FAILURE_RULES.md) | Rules learned from failed takes — symptom → why → how to write it |
 | [FIGHT_RULES.md](FIGHT_RULES.md) | Hard bans and a beat-writing method for hand-to-hand / VFX combat, plus a pre-run checklist |
+| [LONG_TAKES.md](LONG_TAKES.md) | What breaks in 25–30 s single cuts, measured, and how to write around it |
 | [EXAMPLE.md](EXAMPLE.md) | One complete 8-second action cut using every block |
 | [PIPELINE.md](PIPELINE.md) | Which tool does which job, cost notes, and the per-cut workflow |
 
@@ -36,7 +37,8 @@ Solo AI filmmakers and short-form creators fighting the same things:
 
 ## Scope
 
-- Tested on Seedance 2.0 / 2.5 only, mostly 720p, 5–10 s cuts, Korean dialogue.
+- Tested on Seedance 2.0 / 2.5 only, mostly 720p, 5–10 s cuts (some 25–30 s), Korean dialogue.
+- Last updated December 2026 (≈40 new rules since October: references, faces, timing, wording, fights, long takes).
 - Rules come from one production. Some will not transfer to your style. Treat them as a starting checklist.
 - No paid prompt packs are reproduced here. Structures are described in my own words.
 
@@ -57,6 +59,7 @@ MIT.
 - `TEMPLATE.md` — 매 컷 들어가는 고정 7블록, 태그 블록 형식, 액션 프로즈 골격
 - `FAILURE_RULES.md` — 실패 증상 → 원인 → 이렇게 써라
 - `FIGHT_RULES.md` — 격투 컷 금지 목록, 비트 작성법, 돌리기 전 체크리스트
+- `LONG_TAKES.md` — 25~30초 한 컷에서 생기는 문제와 쓰는 법
 - `EXAMPLE.md` — 모든 블록을 쓴 8초 액션 컷 예시 한 개
 - `PIPELINE.md` — 툴별 역할 분담, 비용 메모, 컷 하나 만드는 순서
 
